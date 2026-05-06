@@ -1,0 +1,17 @@
+# Development Dependencies
+# Bao gồm tất cả dependencies từ requirements.txt
+-r requirements.txt
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+
+# Code Quality
+flake8==6.1.0
+pylint==3.0.3
+mypy==1.7.1
+
+# Type Stubs
+types-Pillow==10.1.0.2
+types-python-dateutil==2.8.19.14

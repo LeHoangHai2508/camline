@@ -1,0 +1,4 @@
+# file: C:\Users\Admin\Desktop\project\ver\cam_line\src\presentation_layer\template_dialog.py
+# hypothesis_version: 6.141.1
+
+[1.0, 600, 800, '#212121', '#2196F3', '#4CAF50', '#757575', '#BDBDBD', '#E0E0E0', '#F44336', '#F5F5F5', '#FF9800', '*.*', '*.pdf', '.pdf', '1400x800', '<B1-Motion>', '<ButtonPress-1>', '<ButtonRelease-1>', 'All files', 'Arial', 'Cannot load image', 'Confirm Save', 'Courier', 'Error', 'Image files', 'PDF Support', 'PDF files', 'Preview:', 'ROI Selection:', 'Select Label Image', 'Select Recto ROI', 'Select Verso ROI', 'Success', 'Template Name:', 'Warning', 'all', 'bold', 'hand2', 'nsew', 'red', 'roi_selector', 'white', '⏳ Processing...', '❌ Close', '💾 Save to Database', '💾 Saving...', '📁 Upload Image/PDF']

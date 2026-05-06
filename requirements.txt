@@ -1,0 +1,23 @@
+# Cam AI Dual-Camera Label Inspection System
+# Core Dependencies
+
+# Computer Vision và Image Processing
+opencv-python==4.8.1.78
+numpy==1.24.3
+
+# OCR Engines
+pytesseract==0.3.10
+easyocr>=1.7.0  # NEW: Multilingual OCR engine (replaces PaddleOCR)
+# paddleocr==2.7.0.3  # DEPRECATED: Removed due to PIR API errors
+
+# Image Processing
+Pillow==10.1.0
+
+# Database
+# sqlite3 đã có sẵn trong Python standard library
+
+# GUI
+# tkinter đã có sẵn trong Python standard library
+
+# Utilities
+python-dateutil==2.8.2

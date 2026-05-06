@@ -1,0 +1,4 @@
+# file: C:\Users\Admin\Desktop\project\ver\cam_line\src\application_layer\template_manager.py
+# hypothesis_version: 6.141.1
+
+[0.85, 255, '%Y%m%d_%H%M%S', '/', 'ROI', 'Template', '_', 'active', 'created_at', 'eng', 'height', 'lower_expected_text', 'lower_image_path', 'lower_ocr_roi', 'match_threshold', 'recto', 'recto_ocr_roi', 'symbols', 'template_id', 'template_name', 'templates', 'text_threshold', 'updated_at', 'upper_expected_text', 'upper_image_path', 'upper_ocr_roi', 'utf-8', 'verso', 'verso_ocr_roi', 'w', 'width', 'x', 'y']

@@ -1,0 +1,4 @@
+# file: C:\Users\Admin\Desktop\project\ver\cam_line\src\data_layer\database_manager.py
+# hypothesis_version: 6.141.1
+
+[5.0, 1024, 'PRAGMA journal_mode', 'PRAGMA page_count', 'PRAGMA page_size', 'VACUUM', 'database_path', 'database_size_mb', 'journal_mode', 'scan_logs_count', 'templates_count']
